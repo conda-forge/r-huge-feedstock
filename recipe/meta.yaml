@@ -3,7 +3,7 @@
 
 package:
   name: r-huge
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ca525f3d306a98520962d36d64d2dc3c08f7c1b387d44a2938a88c80ec76f133
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
